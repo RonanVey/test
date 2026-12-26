@@ -6,5 +6,6 @@ package projetMavenTest;
 public class App {
     public static void main(String[] args) {
         System.out.println("Hello World!");
+        int useless = 5;
     }
 }
